@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-black text-white overflow-x-hidden;
+    background-image:
+      radial-gradient(circle at 50% 0%, rgba(34, 197, 94, 0.05) 0%, transparent 40%),
+      radial-gradient(circle at 100% 0%, rgba(34, 197, 94, 0.02) 0%, transparent 30%);
+  }
+}
+
+/* Animations */
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(74, 222, 128, 0.1);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(74, 222, 128, 0.2);
+  }
+}
+
+/* More Info Dropdown Styles */
+.more-info-container {
+  margin-top: 1rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+.more-info-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #888;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.more-info-toggle:hover {
+  border-color: #555;
+  color: #aaa;
+}
+
+.more-info-panel {
+  margin-top: 0.75rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #222;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.stat-row:last-child {
+  border-bottom: none;
+}
+
+.stat-label {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.stat-value {
+  color: #4ade80;
+  font-weight: 600;
+  font-size: 0.9rem;
+  font-family: 'Inter', monospace;
+}
